@@ -1,0 +1,22 @@
+Act as a senior frontend developer and UI/UX designer.
+
+Plan and develop a professional Task Management Application using HTML5, CSS3, and Vanilla JavaScript.
+
+The application must provide complete task management functionality, including creating, editing, deleting, completing, searching, filtering, and prioritizing tasks.
+
+Implement task deadlines, categories, status management, task statistics, and browser local storage for persistent data.
+
+Design a modern productivity dashboard with intuitive navigation, organized task lists, summary cards, priority indicators, modal-based task creation, empty states, and responsive layouts.
+
+Follow professional frontend development practices:
+
+Use semantic HTML and maintainable CSS.
+Organize JavaScript into logical modules.
+Maintain a consistent design system.
+Implement proper validation and error handling.
+Ensure accessibility and responsive behavior.
+Avoid unnecessary dependencies.
+
+The final application must feel like a polished productivity SaaS product rather than a basic to-do list.
+
+Before implementation, establish the product requirements, UI/UX specifications, application architecture, data model, component structure, and acceptance criteria.
